@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "727153085947",
+    "project_id": "tijrti3",
+    "storage_bucket": "tijrti3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727153085947:android:96b738956697d4e8e60f5e",
+        "android_client_info": {
+          "package_name": "com.example.tebst_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzQqBLVcNnC7-3TGIwAC9ao59qGCmToNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727153085947:android:bf64ba033572cb2ae60f5e",
+        "android_client_info": {
+          "package_name": "com.example.tigr_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzQqBLVcNnC7-3TGIwAC9ao59qGCmToNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
