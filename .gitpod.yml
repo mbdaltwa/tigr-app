@@ -1,0 +1,5 @@
+image: ghcr.io/gitpod-io/gitpod-flutter:latest
+
+tasks:
+  - init: flutter doctor
+    command: flutter run -d chrome
